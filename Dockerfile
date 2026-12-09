@@ -1,4 +1,4 @@
-FROM node:26.13-trixie-slim
+FROM node:26.14-trixie-slim
 
 WORKDIR /app
 
